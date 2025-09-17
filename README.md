@@ -1,0 +1,2 @@
+# VIBE
+for vibe coding
